@@ -1,0 +1,9 @@
+schema_version: 20180708
+name: warikan-fc-old-receipt-delete
+version: 0.0.11
+runtime: node
+build_image: fnproject/node:20-dev
+run_image: fnproject/node:20
+entrypoint: node func.js
+memory: 512
+timeout: 120
